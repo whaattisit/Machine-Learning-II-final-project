@@ -1,0 +1,1 @@
+DATASETS ARE IN FOLDER ../datasets/raw, if this folder doesn't exist, create it and place data there
