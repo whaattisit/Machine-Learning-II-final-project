@@ -44,5 +44,14 @@ class FilesDataset(Dataset):
             .str.strip()
         )
 
-        needless = ['id', 'source', 'contributor', 'has_date', 'has_number', 'labeled_by_1', 'labeled_by_2']
+        needless = ['id', 'source', 'contributor', 'has_date', 'has_number', 'labeled_by_1', 'labeled_by_2', 'label']
         self.data = self.data.drop(needless, axis=1, errors='ignore')
+
+        col = self.data.pop('original_folder')
+        self.data.insert(len(self.data.columns), 'original_folder', col) # our "label"
+
+    def checkna(self):
+        if not (self.data.isna().any().any()):
+            print("No missing values")
+        else:
+            print(f"Missing values in: \n{self.data.isna().any()}")

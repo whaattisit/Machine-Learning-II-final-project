@@ -36,4 +36,5 @@ Datasets must be downloaded locally, I will text link later
 
 ## Architecture
 
-The proposed architecture is described in the report; here we will attempt to describe the clustering. The model will output embeddings of file names. These embeddings will be clustered, but names alone will not be enough, so additional data about the file is also needed - the date of creation, whether there are any numbers in the file, and so on. We don’t yet know whether it’s worth combining the embeddings with this data and clustering them as a whole, or clustering them separately and having some kind of “ensemble.” But this is still the first version of the README, so we’ll keep coming up with ideas.
+The proposed architecture is described in the report; here we will attempt to describe the clustering. The model will output embeddings of file names. These embeddings will be clustered, but names alone will not be enough, so additional data about the file is also needed - the date of creation, whether there are any numbers in the file, and so on.
+Model most likely will be Sentence-Transformers from Hugging-Face library. We are going to fine-tune it according to our data.
