@@ -2,4 +2,4 @@
 __pycache__
 config/__pycache__
 datasets/raw
-datasets/preprocessed.csv
+datasets/preprocessed/preprocessed.csv
